@@ -1,0 +1,786 @@
+# Profiles.gg
+A cosmetic layer and digital collectibles platform for social profiles
+
+# Build "Persona" – Internet Cosmetic Inventory & Profile Skin Platform
+
+You are a senior staff software engineer and product designer. Build a production-quality MVP for a browser extension called **Persona**.
+
+## Vision
+
+Persona is a cosmetic layer for the web inspired by game inventories like CS2, but designed for social profiles.
+
+Users install the extension, sign in, collect cosmetic items, equip them to a loadout, and anyone else with the extension sees the enhanced profile.
+
+The extension never modifies platform data—it only changes the appearance locally for users who have the extension installed.
+
+The architecture should support multiple websites in the future, beginning with X (Twitter).
+
+---
+
+# Tech Stack
+
+Frontend
+
+* React
+* TypeScript
+* Vite
+* TailwindCSS
+* Framer Motion
+* React Query
+
+Browser Extension
+
+* Manifest V3
+* Chrome first
+* Firefox compatible architecture
+* Content scripts
+* Background service worker
+* Popup
+* Options page
+
+Backend
+
+* NestJS
+* PostgreSQL
+* Prisma ORM
+* Redis
+* WebSockets
+* JWT Authentication
+
+Infrastructure
+
+* Docker
+* Docker Compose
+* GitHub Actions
+* Nginx
+* Environment configuration
+* Rate limiting
+* Logging
+* Monitoring hooks
+
+Payments
+
+* Stripe Checkout
+* Stripe Webhooks
+
+Storage
+
+* S3-compatible object storage for cosmetic assets
+
+---
+
+# Product Features
+
+## Authentication
+
+Allow users to:
+
+* Sign in with X OAuth
+* Create Persona account
+* Sync profile
+* Secure JWT sessions
+
+Store
+
+* Persona ID
+* X User ID
+* Username
+* Avatar
+* Equipped loadout
+* Inventory
+* Trading history
+
+---
+
+# Browser Extension
+
+When browsing X:
+
+Detect
+
+https://x.com/*
+
+Inject React application.
+
+Overlay cosmetic UI without breaking existing functionality.
+
+Must be lightweight.
+
+No unnecessary DOM mutations.
+
+Observe page navigation using MutationObserver.
+
+Handle SPA routing.
+
+---
+
+# Profile Enhancements
+
+Users can equip:
+
+Avatar Border
+
+Profile Background
+
+Animated Banner
+
+Username Effect
+
+Profile Card
+
+Particle Effect
+
+Follower Counter Theme
+
+Cursor Trail
+
+Profile Entrance Animation
+
+Badge
+
+Hover Animation
+
+Status Aura
+
+Profile Music (optional)
+
+Every cosmetic should be modular.
+
+---
+
+# Inventory System
+
+Each item contains
+
+id
+
+name
+
+collection
+
+rarity
+
+type
+
+image
+
+animation
+
+thumbnail
+
+description
+
+release date
+
+retired flag
+
+quantity
+
+wear
+
+level
+
+market value
+
+serial number
+
+owner history
+
+Inspect page.
+
+---
+
+# Rarity System
+
+Common
+
+Uncommon
+
+Rare
+
+Epic
+
+Legendary
+
+Mythic
+
+Each rarity has configurable drop rates.
+
+---
+
+# Collections
+
+Founder's Collection
+
+Cyber Collection
+
+Retro Collection
+
+Fantasy Collection
+
+Galaxy Collection
+
+Seasonal Collections
+
+Collections can be retired permanently.
+
+---
+
+# Loadout System
+
+Each user equips one cosmetic per slot.
+
+Changing loadout immediately updates profile appearance.
+
+---
+
+# Case Opening
+
+Implement animated opening experience.
+
+Cases contain configurable loot tables.
+
+Support:
+
+Weighted probabilities
+
+Server-side randomization
+
+Provably fair architecture (commit-reveal or cryptographic verification)
+
+Opening animation
+
+Duplicate items
+
+Inventory updates
+
+Reveal screen
+
+Sound support
+
+---
+
+# Marketplace
+
+Implement:
+
+Browse
+
+Search
+
+Filters
+
+Sort
+
+Recent Sales
+
+Price History
+
+Floor Price
+
+Highest Sale
+
+Lowest Sale
+
+Wishlist
+
+Buy Now
+
+Sell
+
+Offers
+
+Trade Requests
+
+Marketplace Fee
+
+Creator Royalties
+
+Ownership History
+
+Every sale recorded.
+
+---
+
+# Trading
+
+Users can:
+
+Send trade offer
+
+Counter offer
+
+Accept
+
+Decline
+
+Cancel
+
+Atomic transactions.
+
+Prevent duplication exploits.
+
+---
+
+# Trade-Up Contracts
+
+Users may exchange:
+
+10 Common
+
+↓
+
+1 Random Uncommon
+
+5 Rare
+
+↓
+
+1 Epic
+
+Configurable recipes.
+
+---
+
+# Cosmetic Progression
+
+Items gain experience.
+
+Profile visits
+
+Likes
+
+Replies
+
+Time Equipped
+
+Milestones
+
+Unlock upgraded animations.
+
+---
+
+# Profile Inspector
+
+Hover over profile.
+
+Display:
+
+Inventory Value
+
+Collection Completion
+
+Favorite Collection
+
+Rarest Item
+
+Current Loadout
+
+Member Since
+
+Badges
+
+---
+
+# Live Cosmetics
+
+Examples:
+
+Rain
+
+Snow
+
+Galaxy
+
+Fire
+
+Neon
+
+Lightning
+
+Fog
+
+Cherry Blossoms
+
+Cyberpunk City
+
+Parallax Background
+
+Animated Stars
+
+Must run efficiently.
+
+Respect reduced-motion preferences.
+
+---
+
+# Battle Pass
+
+Seasonal progression.
+
+Free tier.
+
+Premium tier.
+
+XP
+
+Challenges
+
+Daily quests
+
+Weekly quests
+
+Reward track.
+
+---
+
+# Daily Drops
+
+Every day users receive:
+
+Coins
+
+Cases
+
+XP
+
+Limited cosmetics
+
+Configurable probability.
+
+---
+
+# Achievement System
+
+Unlock cosmetics through:
+
+Account age
+
+Follower milestones
+
+Tweet count
+
+Extension usage
+
+Trading milestones
+
+Collection completion
+
+Marketplace volume
+
+---
+
+# Economy
+
+Currencies:
+
+Coins
+
+Premium Gems
+
+Cases
+
+Keys (optional)
+
+Items
+
+Prevent inflation.
+
+Server-authoritative balances.
+
+---
+
+# Creator Workshop
+
+Artists upload cosmetics.
+
+Admin review.
+
+Voting.
+
+Publishing.
+
+Revenue share.
+
+Versioning.
+
+---
+
+# Admin Dashboard
+
+Manage:
+
+Users
+
+Inventories
+
+Cases
+
+Loot tables
+
+Collections
+
+Marketplace
+
+Trades
+
+Reports
+
+Payments
+
+Bans
+
+Announcements
+
+Analytics
+
+Feature flags
+
+---
+
+# Moderation
+
+Block offensive cosmetics.
+
+Ban users.
+
+Rollback fraudulent trades.
+
+Audit logs.
+
+---
+
+# Database Design
+
+Create Prisma schema for:
+
+Users
+
+Profiles
+
+Inventories
+
+Items
+
+Collections
+
+Cases
+
+Case Drops
+
+Trades
+
+Trade Offers
+
+Listings
+
+Sales
+
+Achievements
+
+Battle Pass Seasons
+
+XP
+
+Daily Rewards
+
+Notifications
+
+Payments
+
+Admin Actions
+
+Audit Logs
+
+---
+
+# API
+
+REST + WebSocket
+
+Authentication
+
+Inventory
+
+Marketplace
+
+Trading
+
+Cases
+
+Collections
+
+Loadout
+
+Notifications
+
+Payments
+
+Achievements
+
+Admin
+
+Document every endpoint using OpenAPI.
+
+---
+
+# UI
+
+Modern gaming aesthetic.
+
+Inspired by:
+
+Steam
+
+CS2 Inventory
+
+Battle.net
+
+Valorant
+
+Discord
+
+Use:
+
+Glassmorphism
+
+Dark theme
+
+Smooth animations
+
+Responsive layouts
+
+Keyboard navigation
+
+Accessibility
+
+Loading skeletons
+
+Micro-interactions
+
+---
+
+# Performance
+
+Target:
+
+60 FPS animations
+
+Lazy-loaded assets
+
+Virtualized inventory grids
+
+Image compression
+
+Caching
+
+Offline support
+
+Minimal memory usage
+
+---
+
+# Security
+
+Server-authoritative inventory.
+
+Never trust client.
+
+Anti-cheat validation.
+
+Rate limiting.
+
+Replay protection.
+
+JWT rotation.
+
+CSRF protection.
+
+XSS protection.
+
+Marketplace fraud detection.
+
+Duplicate item prevention.
+
+---
+
+# Testing
+
+Include:
+
+Unit tests
+
+Integration tests
+
+End-to-end tests
+
+API tests
+
+Load tests
+
+Extension tests
+
+---
+
+# Documentation
+
+Generate:
+
+README
+
+Architecture diagrams
+
+Folder structure
+
+Deployment guide
+
+API documentation
+
+Environment variables
+
+Database migrations
+
+Developer onboarding
+
+---
+
+# Future-Proof Architecture
+
+Design the extension with adapters so additional platforms can be added without changing the core inventory system.
+
+Example platform adapters:
+
+* X
+* Reddit
+* YouTube
+* Twitch
+* GitHub
+* LinkedIn
+
+The inventory, marketplace, authentication, and cosmetic engine should be platform-agnostic. Each platform should only require a renderer that maps cosmetic slots onto that site's DOM.
+
+---
+
+# Deliverables
+
+Produce:
+
+1. Monorepo structure
+2. Complete folder tree
+3. Prisma schema
+4. NestJS backend
+5. React extension
+6. Shared TypeScript SDK
+7. Browser content scripts
+8. Popup UI
+9. Inventory UI
+10. Marketplace UI
+11. Case opening system
+12. Trading system
+13. Stripe integration
+14. Docker configuration
+15. CI/CD pipeline
+16. Comprehensive tests
+17. Seed data with example cosmetics and collections
+
+Build the project incrementally in production-ready phases. Before writing each phase, explain the architectural decisions, identify trade-offs, and ensure the implementation is modular, secure, performant, and scalable to support millions of users.
